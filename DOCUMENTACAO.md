@@ -1,0 +1,54 @@
+# Componentes do react-native
+<Text></Text> -> Como se fosse o p do HTML, Guarda texto.
+<View></View> -> Como se fosse a div do HTML. Guarda bloco.
+<Pressable></Pressable> -> Envolve algum elemento a ser pressionado.
+SyleSheet -> Cria uma folha de estilo para estilização.
+
+
+# Comandos do REACT NATIVE
+1. npx create-expo-app@3 nomedoprojeto -> Cria um app react native com o nome desejado na versão 3.
+2. npm start -> Prepara/roda o servidor para ser executado.
+3. npm run reset-project -> Reseta o projeto para uma versão mais limpa.
+4. npm i ou npm install -> Instala todas as bibliotecas necessárias do node.
+
+# CASES
+snake_case -> nome_do_projeto
+cammelCase -> nomeDoProjeto
+PascalCase -> NomeDoProjeto
+kebab-case -> nome-do-projeto
+
+# CASES EM REACT NATIVE
+arquivo -> ``snake_case``, mas pode ser cammelCase.
+componente -> ``PascalCase``.
+função -> ``cammelCase``.
+
+## Estrutura do projeto vollmed
+🗂️app
+- 📂components
+-- 📕LabeledInput.jsx
+- 📂services
+- 📂screens
+-- 📗LoginScreen.jsx
+-- 📘RegisterScreen.jsx
+
+
+## OBS:
+1. Em react native, as propriedades também são conhecidas como props
+2. Quando você for criar a estilização através do styleSheet, a constante deverá estar no padrão camelCase
+3. Na customização do styles, será necessário deixar uma virgula após cada seletor e após cada propriedade dentro do selector. `UMA BOA PRATICA` 
+
+
+## Componentes primitivos
+<SafeAreaView> -> É um componente que garante que o contéudo seja exibido dentro das areas seguras a tela, evitando sobreposição com elementos do sistema como a barra de status.
+<ScrollView> -> É um componente que permite a rolagem de conteudo quando ele excede o espaço disponivel na tela, garantindo que todos os campos do formulario sejam acessiveis mesmo em dispositivos moveis.
+<TouchbleOpacity> -> é um componente que cria uma área clicável.
+
+
+
+
+## Props primitivas
+keyboard type = "email-adress" -> é uma pop do TextInput que otimiza o teclado para a entrada de email, 
+
+
+
+
